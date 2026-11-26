@@ -4,6 +4,7 @@ Public privacy policies for the games by **Dazh Games**, hosted with GitHub Page
 
 - Index: https://saconsulting428-svg.github.io/dazhgames-privacy/
 - Gap Walker: https://saconsulting428-svg.github.io/dazhgames-privacy/gapwalker.html
+- Bounce Back: https://saconsulting428-svg.github.io/dazhgames-privacy/bounce-back/
 
 Contact: danishtech578@gmail.com
 
